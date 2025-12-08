@@ -2,7 +2,8 @@ fastapi>=0.110,<1.0
 uvicorn[standard]>=0.23,<1.0
 python-multipart>=0.0.9,<0.1.0
 pillow>=10.0,<11.0
-tensorflow-cpu>=2.15,<2.17
+# TensorFlow 2.20+ provides prebuilt wheels for Python 3.13 used by Streamlit Cloud
+tensorflow-cpu>=2.20,<2.21
 numpy>=1.26,<3.0
 streamlit>=1.36,<2.0
 gdown>=5.2.0,<6.0
